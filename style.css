@@ -1,0 +1,87 @@
+@import url("https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap");
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Ubuntu", sans-serif;
+}
+
+.container {
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(#706bb8, #c735a5);
+}
+
+.selector {
+  width: 350px;
+}
+
+#selectField {
+  width: 100%;
+  padding: 15px 20px;
+  margin-bottom: 30px;
+  background: #ede8f0;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+}
+
+#list {
+  width: 100%;
+  background: #ede8f0;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.options {
+  width: 100%;
+  padding: 15px;
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.options:hover {
+  background-color: #dbdcdc;
+}
+
+.fa-facebook {
+  color: #1877f2;
+}
+.fa-whatsapp {
+  color: #26cc64;
+}
+.fa-pinterest {
+  color: #df0022;
+}
+.fa-twitter {
+  color: #1c96e8;
+}
+.fa-instagram {
+  color: #dd297e;
+}
+.fa-youtube {
+  color: #ff0000;
+}
+
+.hideDropdown {
+  visibility: hidden;
+}
+
+#selectField i {
+  transition: transform 0.3s;
+}
+#selectField p {
+  user-select: none;
+}
+.rotate {
+  transform: rotate(180deg);
+}
